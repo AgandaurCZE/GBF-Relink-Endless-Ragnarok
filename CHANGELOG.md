@@ -2,6 +2,11 @@
 
 Every change, newest first: what changed from what into what, the date, the checks run and their result.
 
+## 23 Nov 2026: weekly backup of the notebook and tier editor data (Claude, scheduled)
+- First backup: `docs/testkit/notebook-backup.json` (Test Notebook `tests`, `entries`) and `docs/testkit/tier-editor-backup.json` (Tier List Editor `config/tiers`, `roster`, `lists`). All empty for now. `CHARACTERS` is empty, so no roster entries added.
+- Health check: both workflows green in the last 7 days; the live site could not be fetched from the scheduled run (permission prompt unanswered), last publish run green.
+- Checks: `python3 tools/check_all.py`: ALL CHECKS PASSED.
+
 ## 17 Nov 2026: weekly health check (Claude)
 - Scheduled task "Relink guide weekly health check" (Mondays 9:57 Prague, first run 23 Nov 2026; runs without asking): checks, last workflow runs, live site, backups of the Test Notebook and Tier List Editor data into `docs/testkit/*-backup.json`, roster sync for the editor; a message to David only when something is wrong. Described in `docs/README.md`.
 
